@@ -1,0 +1,465 @@
+{
+  "date": "2026-11-23",
+  "generated_at": "2026-11-23T19:46:51.595748+00:00",
+  "posts": [
+    {
+      "source": "github",
+      "source_id": "gh_795775446",
+      "url": "https://github.com/harry7557558/spirula-studio",
+      "author": {
+        "name": "harry7557558",
+        "username": "harry7557558",
+        "headline": ""
+      },
+      "content": "spirula-studio: Cross-vendor 3D Gaussian Splatting trainer - video to splat to mesh, Vulkan or CUDA.",
+      "metrics": {
+        "stars": 2572,
+        "forks": 248
+      },
+      "topics": [
+        "360-camera",
+        "3d-gaussian-splatting",
+        "3d-reconstruction",
+        "3dgs",
+        "3dgs-acceleration",
+        "computer-vision",
+        "cross-vendor",
+        "cuda",
+        "gaussian-splatting",
+        "mesh-generation",
+        "quantized-training",
+        "structure-from-motion",
+        "vram-optimization",
+        "vulkan"
+      ],
+      "published_at": "2024-05-04T03:03:05Z",
+      "ai": {
+        "domain": "3d_rendering",
+        "title": "Cross-vendor 3D Gaussian Splatting trainer with video-to-splat-to-mesh pipeline",
+        "author_role": "3D/Graphics Developer",
+        "keywords": [
+          "3DGS",
+          "Gaussian Splatting",
+          "video to 3D",
+          "mesh conversion",
+          "Vulkan",
+          "CUDA",
+          "cross-platform"
+        ],
+        "workflow_stage": "asset creation",
+        "tools_mentioned": [
+          "Vulkan",
+          "CUDA"
+        ],
+        "has_demo_or_repo": true,
+        "summary": "Spirula Studio is a cross-vendor 3D Gaussian Splatting trainer that processes video input into splat representations and converts them to mesh geometry. Supports both Vulkan and CUDA backends for training flexibility.",
+        "why_important": "Provides end-to-end pipeline from video capture to usable 3D assets with platform-agnostic rendering backends.",
+        "learnings": "Video-to-splat-to-mesh workflow can run on either Vulkan or CUDA, enabling 3DGS training across different hardware configurations.",
+        "worth_bookmarking": true,
+        "credibility_score": 8,
+        "creative_workflow_value": 9
+      }
+    },
+    {
+      "source": "github",
+      "source_id": "gh_1464271688",
+      "url": "https://github.com/bookwjitchieni1986/blender-ai-mcp-addon",
+      "author": {
+        "name": "bookwjitchieni1986",
+        "username": "bookwjitchieni1986",
+        "headline": ""
+      },
+      "content": "blender-ai-mcp-addon: AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+      "metrics": {
+        "stars": 2765,
+        "forks": 40
+      },
+      "topics": [
+        "ai-agents",
+        "ai-assistant",
+        "blender",
+        "blender-addon",
+        "blender-ai",
+        "blender-automation",
+        "blender-mcp",
+        "blender-plugin",
+        "blender-scripting",
+        "bpy",
+        "chatgpt",
+        "claude",
+        "gemini",
+        "llm",
+        "mcp",
+        "mcp-for-blender",
+        "mcp-server",
+        "model-context-protocol",
+        "ollama",
+        "opencode"
+      ],
+      "published_at": "2026-11-19T14:43:10Z",
+      "ai": {
+        "domain": "3d_rendering",
+        "title": "AI assistant and MCP server for Blender with multi-agent workflows and bpy scripting",
+        "author_role": "Blender Developer",
+        "keywords": [
+          "Blender",
+          "MCP",
+          "AI assistant",
+          "bpy",
+          "Python scripting",
+          "multi-agent",
+          "ChatGPT",
+          "Claude",
+          "Gemini",
+          "Ollama"
+        ],
+        "workflow_stage": "iteration / refinement",
+        "tools_mentioned": [
+          "Blender",
+          "ChatGPT",
+          "Claude",
+          "Gemini",
+          "Ollama",
+          "OpenCode",
+          "MCP"
+        ],
+        "has_demo_or_repo": true,
+        "summary": "Blender AI MCP addon integrates AI assistants directly into Blender with visual chat interface, scene manipulation tools, and multi-agent workflow support. Connects to ChatGPT, Claude, Gemini, and local Ollama models for bpy Python scripting assistance.",
+        "why_important": "Brings conversational AI directly into 3D workflow, enabling natural language control of Blender's Python API and scene operations.",
+        "learnings": "MCP server architecture allows multiple AI models to interact with Blender's bpy API, enabling both guided scripting and autonomous scene manipulation.",
+        "worth_bookmarking": true,
+        "credibility_score": 8,
+        "creative_workflow_value": 9
+      }
+    },
+    {
+      "source": "github",
+      "source_id": "gh_1368569221",
+      "url": "https://github.com/sixtysevenlf/dsh-blender-plugin",
+      "author": {
+        "name": "sixtysevenlf",
+        "username": "sixtysevenlf",
+        "headline": ""
+      },
+      "content": "dsh-blender-plugin: DSH × Blender 直连插件 v3.0.6：15 个模型工具让 AI 驱动 GUI Blender（视口 / 自定义视角 / 无头 worker / 作业层 / 事务回滚 / 配方库），34 family / 228 op 契约层；npm 安装 + addon zip，GUI 优先、无头备用；dsh-TUI 选中 chip / @ 提及 / /blender，随包建模 skill，支持 WSL / Windows / macOS。",
+      "metrics": {
+        "stars": 2258,
+        "forks": 105
+      },
+      "topics": [
+        "3d-modeling",
+        "ai-agent",
+        "automation",
+        "blender",
+        "bpy",
+        "cycles",
+        "dsh",
+        "dsh-plugin",
+        "tooling"
+      ],
+      "published_at": "2026-09-13T16:07:04Z",
+      "ai": {
+        "domain": "3d_rendering",
+        "title": "DSH × Blender 直连插件 v3.0.6：15 个模型工具让 AI 驱动 GUI Blender",
+        "author_role": "Blender Plugin Developer",
+        "keywords": [
+          "Blender",
+          "AI 驱动",
+          "视口",
+          "无头渲染",
+          "worker",
+          "作业层",
+          "事务回滚",
+          "配方库",
+          "WSL",
+          "macOS"
+        ],
+        "workflow_stage": "asset creation",
+        "tools_mentioned": [
+          "Blender",
+          "dsh-TUI",
+          "npm",
+          "WSL"
+        ],
+        "has_demo_or_repo": true,
+        "summary": "DSH × Blender插件提供15个AI模型工具，支持GUI视口操作、自定义视角、无头worker模式、作业层管理和事务回滚功能。包含34 family / 228 op契约层，支持WSL、Windows和macOS平台。",
+        "why_important": "将AI驱动的建模能力直接集成到Blender工作流中，支持有界面和无界面两种工作模式，提供事务级别的操作回滚。",
+        "learnings": "AI驱动的3D工作流需要同时支持GUI交互和无头批处理模式，契约层架构可以标准化228种操作类型。",
+        "worth_bookmarking": true,
+        "credibility_score": 8,
+        "creative_workflow_value": 8
+      }
+    },
+    {
+      "source": "github",
+      "source_id": "gh_1207010600",
+      "url": "https://github.com/visualbruno/3DGenStudio",
+      "author": {
+        "name": "visualbruno",
+        "username": "visualbruno",
+        "headline": ""
+      },
+      "content": "3DGenStudio: Orchestrate complete 3D generation pipelines — from text-to-image, image editing, mesh generation, UV unwrapping, to texturing — all in a single visual workspace powered by ComfyUI and external APIs.",
+      "metrics": {
+        "stars": 817,
+        "forks": 113
+      },
+      "topics": [],
+      "published_at": "2026-04-10T13:34:31Z",
+      "ai": {
+        "domain": "3d_rendering",
+        "title": "Orchestrate complete 3D pipelines in ComfyUI: text-to-image, mesh gen, UV unwrapping to texturing",
+        "author_role": "3D Pipeline Developer",
+        "keywords": [
+          "3D generation",
+          "ComfyUI",
+          "text-to-image",
+          "mesh generation",
+          "UV unwrapping",
+          "texturing",
+          "pipeline orchestration"
+        ],
+        "workflow_stage": "asset creation",
+        "tools_mentioned": [
+          "ComfyUI",
+          "external APIs"
+        ],
+        "has_demo_or_repo": true,
+        "summary": "3DGenStudio orchestrates complete 3D asset generation pipelines within ComfyUI's visual node interface. Chains text-to-image generation, image editing, mesh generation, UV unwrapping, and texturing using ComfyUI nodes and external API integrations.",
+        "why_important": "Unifies the entire 3D asset creation pipeline in a single visual workspace, eliminating manual handoff between separate tools.",
+        "learnings": "ComfyUI's node system can orchestrate multi-stage 3D workflows from concept images through UV-mapped textured meshes using API integrations.",
+        "worth_bookmarking": true,
+        "credibility_score": 7,
+        "creative_workflow_value": 9
+      }
+    },
+    {
+      "source": "github",
+      "source_id": "gh_1177402105",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "author": {
+        "name": "heygen-com",
+        "username": "heygen-com",
+        "headline": ""
+      },
+      "content": "hyperframes: Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "metrics": {
+        "stars": 88847,
+        "forks": 8286
+      },
+      "topics": [
+        "agent-skills",
+        "ai",
+        "ai-agents",
+        "ai-video",
+        "ai-video-editor",
+        "animation",
+        "claude-code",
+        "ffmpeg",
+        "gsap",
+        "html",
+        "html-to-video",
+        "mcp",
+        "motion-graphics",
+        "puppeteer",
+        "remotion-alternative",
+        "rendering",
+        "typescript",
+        "video-editing",
+        "video-editor",
+        "video-generation"
+      ],
+      "published_at": "2026-03-10T01:51:06Z",
+      "ai": {
+        "domain": "film_video",
+        "title": "Open-source AI video editor: edit footage or create videos with Claude/Codex via HTML to MP4",
+        "author_role": "Video Developer",
+        "keywords": [
+          "video editing",
+          "AI editor",
+          "Claude Code",
+          "Codex",
+          "HTML to video",
+          "HeyGen",
+          "MP4 rendering"
+        ],
+        "workflow_stage": "layout / composition",
+        "tools_mentioned": [
+          "Claude Code",
+          "Codex",
+          "HeyGen Studio"
+        ],
+        "has_demo_or_repo": true,
+        "summary": "Hyperframes is an open-source AI video editor that lets you edit existing footage or create new videos using AI agents like Claude Code and Codex. Write HTML templates that render directly to MP4 video output.",
+        "why_important": "Bridges web development workflows with video production by treating HTML as a video editing format that AI agents can manipulate.",
+        "learnings": "HTML-to-video rendering enables AI coding agents to create and edit videos using familiar web markup instead of traditional NLE interfaces.",
+        "worth_bookmarking": true,
+        "credibility_score": 8,
+        "creative_workflow_value": 8
+      }
+    },
+    {
+      "source": "github",
+      "source_id": "gh_1179682343",
+      "url": "https://github.com/LottieFiles/motion-design-skill",
+      "author": {
+        "name": "LottieFiles",
+        "username": "LottieFiles",
+        "headline": ""
+      },
+      "content": "motion-design-skill: Universal motion design principles for AI agents — timing, easing, choreography, and Disney animation principles adapted for UI",
+      "metrics": {
+        "stars": 3618,
+        "forks": 271
+      },
+      "topics": [
+        "agent-skills",
+        "animation",
+        "lottie",
+        "motion-design",
+        "ui"
+      ],
+      "published_at": "2026-03-12T09:19:05Z",
+      "ai": {
+        "domain": "motion_design",
+        "title": "Universal motion design principles for AI agents: timing, easing, choreography, Disney principles",
+        "author_role": "Motion Design Specialist",
+        "keywords": [
+          "motion design",
+          "animation principles",
+          "timing",
+          "easing",
+          "choreography",
+          "Disney principles",
+          "UI animation",
+          "AI agents"
+        ],
+        "workflow_stage": "animation / motion",
+        "tools_mentioned": [
+          "LottieFiles"
+        ],
+        "has_demo_or_repo": true,
+        "summary": "Motion design skill codifies universal animation principles for AI agents, adapting Disney's animation fundamentals for UI contexts. Covers timing, easing curves, choreography, and motion design principles in machine-readable formats.",
+        "why_important": "Enables AI agents to generate motion design that follows established animation principles rather than arbitrary timing choices.",
+        "learnings": "Classic animation principles (Disney's 12 principles) can be formalized as structured knowledge for AI agents to apply in UI motion design workflows.",
+        "worth_bookmarking": true,
+        "credibility_score": 8,
+        "creative_workflow_value": 8
+      }
+    },
+    {
+      "source": "github",
+      "source_id": "gh_1174289380",
+      "url": "https://github.com/Forget-C/Jellyfish",
+      "author": {
+        "name": "Forget-C",
+        "username": "Forget-C",
+        "headline": ""
+      },
+      "content": "Jellyfish: 开源 AI短剧生成与短剧制作工作台，支持剧本拆解、短剧分镜、角色一致性管理和视频生成。Open-source AI short drama studio for storyboarding and video generation.",
+      "metrics": {
+        "stars": 7302,
+        "forks": 1260
+      },
+      "topics": [
+        "ai",
+        "ai-short-drama",
+        "short-drama",
+        "storyboarding",
+        "video-generation"
+      ],
+      "published_at": "2026-03-06T09:20:08Z",
+      "ai": {
+        "domain": "film_video",
+        "title": "开源 AI短剧生成与短剧制作工作台，支持剧本拆解、短剧分镜、角色一致性管理和视频生成",
+        "author_role": "Video Production Developer",
+        "keywords": [
+          "short drama",
+          "storyboarding",
+          "character consistency",
+          "video generation",
+          "script breakdown",
+          "分镜"
+        ],
+        "workflow_stage": "concept / ideation",
+        "tools_mentioned": [
+          "Jellyfish"
+        ],
+        "has_demo_or_repo": true,
+        "summary": "Jellyfish是一个开源AI短剧制作工作台，提供剧本拆解、分镜设计、角色一致性管理和视频生成功能。整合了从前期策划到成片输出的完整短剧制作流程。",
+        "why_important": "为短剧创作者提供端到端制作工具链，特别解决角色一致性这一AI视频生成的关键难题。",
+        "learnings": "AI短剧工作流需要在剧本拆解、分镜设计和角色一致性管理之间建立系统化连接。",
+        "worth_bookmarking": true,
+        "credibility_score": 7,
+        "creative_workflow_value": 8
+      }
+    },
+    {
+      "source": "github",
+      "source_id": "gh_1321408165",
+      "url": "https://github.com/kaomei/stickman-video-director",
+      "author": {
+        "name": "kaomei",
+        "username": "kaomei",
+        "headline": ""
+      },
+      "content": "stickman-video-director: AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 14+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
+      "metrics": {
+        "stars": 7643,
+        "forks": 1341
+      },
+      "topics": [
+        "agent-skills",
+        "ai-animation-generator",
+        "ai-video-production",
+        "animation",
+        "claude-code",
+        "claude-skills",
+        "codex-skill",
+        "content-creation",
+        "creator-tools",
+        "explainer-video",
+        "faceless-youtube",
+        "generative-ai",
+        "stick-figure",
+        "stickman",
+        "storytelling",
+        "text-to-video",
+        "tiktok",
+        "video-generation",
+        "youtube-automation",
+        "youtube-shorts"
+      ],
+      "published_at": "2026-08-03T07:44:33Z",
+      "ai": {
+        "domain": "film_video",
+        "title": "AI Agent Skill: Turn scripts into animated stickman videos with 14+ styles, voiceover & captions",
+        "author_role": "Video Automation Developer",
+        "keywords": [
+          "stickman animation",
+          "script to video",
+          "Claude Code",
+          "Codex",
+          "faceless video",
+          "YouTube Shorts",
+          "TikTok",
+          "voiceover",
+          "captions",
+          "SFX"
+        ],
+        "workflow_stage": "animation / motion",
+        "tools_mentioned": [
+          "Claude Code",
+          "Codex"
+        ],
+        "has_demo_or_repo": true,
+        "summary": "Stickman Video Director is an AI agent skill that converts scripts into animated stickman videos with 14+ visual styles. Automatically generates voiceover, captions, and sound effects for faceless YouTube, Shorts, and TikTok content.",
+        "why_important": "Automates the entire production pipeline for faceless video content, from script input to finished video with synchronized audio and text.",
+        "learnings": "Agent skills can orchestrate multi-modal generation (animation, voice, captions, SFX) from text input, packaging complete video workflows as reusable AI capabilities.",
+        "worth_bookmarking": true,
+        "credibility_score": 7,
+        "creative_workflow_value": 8
+      }
+    }
+  ]
+}
